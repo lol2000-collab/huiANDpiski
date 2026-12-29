@@ -24,14 +24,14 @@ body {
     border: 6px outset #ffffff;
     padding: 4%;
     box-shadow: 12px 12px 0px #000000;
-    font-family: "Arial;
+    font-family: Arial, sans-serif;
     color: #000000;
     transform: rotate(-0.6deg);
 }
 
 /* Заголовок с резиновым размером шрифта */
 h1 {
-    font-family: "Impact", "Times New Roman", serif;
+    font-family: Arial, sans-serif;
     /* Шрифт сам уменьшается на мобиле и растет на ПК */
     font-size: clamp(1.4rem, 4.5vw, 2.4rem);
     color: #ff0000;
@@ -55,7 +55,7 @@ h1 {
 
 /* Вводный абзац */
 h1 + p {
-    font-family: "Times New Roman", Times, serif;
+    font-family: Arial, sans-serif;
     font-size: clamp(1rem, 2.5vw, 1.2rem);
     font-weight: bold;
     color: #000080;
