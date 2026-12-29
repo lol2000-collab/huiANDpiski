@@ -24,7 +24,7 @@ body {
     border: 6px outset #ffffff;
     padding: 4%;
     box-shadow: 12px 12px 0px #000000;
-    font-family: "Comic Sans MS", "Comic Sans", cursive, sans-serif;
+    font-family: "sans-serif;
     color: #000000;
     transform: rotate(-0.6deg);
 }
